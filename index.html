@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoidVoyage — Viagens Espaciais do Futuro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== STARS BACKGROUND ========== -->
+  <div class="stars-container" aria-hidden="true">
+    <div class="stars layer-1"></div>
+    <div class="stars layer-2"></div>
+    <div class="stars layer-3"></div>
+    <div class="shooting-star s1"></div>
+    <div class="shooting-star s2"></div>
+    <div class="shooting-star s3"></div>
+  </div>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="nav-header">
+    <nav class="nav-inner">
+      <a href="#" class="logo" aria-label="VoidVoyage Home">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">VoidVoyage</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#destinos">Destinos</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#como-funciona">Como Funciona</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+      </ul>
+      <a href="#reservar" class="btn btn-nav">Reservar Agora</a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ========== COUNTDOWN BANNER ========== -->
+  <div class="countdown-banner">
+    <div class="countdown-inner">
+      <span class="countdown-label">🚀 Próximo lançamento — Missão Lunar</span>
+      <div class="countdown-timer">
+        <div class="countdown-unit"><span id="cd-days">00</span><small>dias</small></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit"><span id="cd-hours">00</span><small>horas</small></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit"><span id="cd-mins">00</span><small>min</small></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-unit"><span id="cd-secs">00</span><small>seg</small></div>
+      </div>
+      <a href="#reservar" class="countdown-cta">Garantir vaga →</a>
+    </div>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="dot"></span> Inaugurando Rotas em 2027
+      </p>
+      <h1 class="hero-title">
+        O Universo<br />
+        <span class="gradient-text">é o seu destino</span>
+      </h1>
+      <p class="hero-subtitle">
+        Viagens comerciais para órbita lunar, estação Artemis e a superfície de Marte.
+        Experiências únicas que só 0,001% da humanidade viverá.
+      </p>
+
+      <div class="search-card glass">
+        <div class="search-field">
+          <label>Destino</label>
+          <select>
+            <option>🌙 Órbita Lunar</option>
+            <option>🚀 Estação Artemis</option>
+            <option>🔴 Superfície de Marte</option>
+            <option>🪐 Flyby de Júpiter</option>
+          </select>
+        </div>
+        <div class="divider-v"></div>
+        <div class="search-field">
+          <label>Partida</label>
+          <input type="date" value="2027-06-15" />
+        </div>
+        <div class="divider-v"></div>
+        <div class="search-field">
+          <label>Passageiros</label>
+          <select>
+            <option>1 Passageiro</option>
+            <option>2 Passageiros</option>
+            <option>Grupo (3–6)</option>
+          </select>
+        </div>
+        <button class="btn btn-primary search-btn">
+          <span>Explorar</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <strong class="count-up" data-target="4200" data-suffix="+">0</strong>
+          <span>Passageiros formados</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong class="count-up" data-target="38">0</strong>
+          <span>Missões realizadas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong class="count-up" data-target="100" data-suffix="%">0</strong>
+          <span>Taxa de retorno seguro</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="planet-ring"></div>
+      <div class="planet"></div>
+      <div class="orbiting-moon"></div>
+      <div class="glow-orb"></div>
+      <div class="particle p1"></div>
+      <div class="particle p2"></div>
+      <div class="particle p3"></div>
+      <div class="particle p4"></div>
+    </div>
+  </section>
+
+  <!-- ========== DESTINOS ========== -->
+  <section class="section destinos" id="destinos">
+    <div class="container">
+      <header class="section-header">
+        <p class="section-tag">Onde Você Vai</p>
+        <h2>Escolha seu <span class="gradient-text">destino</span></h2>
+        <p class="section-desc">Três rotas exclusivas com diferentes níveis de imersão espacial. Cada jornada é projetada para ser inesquecível.</p>
+      </header>
+      <div class="destinos-grid">
+        <article class="destino-card glass reveal-item">
+          <div class="card-badge">Mais Popular</div>
+          <div class="card-icon">🌙</div>
+          <h3>Órbita Lunar</h3>
+          <p>7 dias em órbita a 100km da superfície. Veja a Terra nascer sobre o horizonte cinza da Lua com seus próprios olhos.</p>
+          <ul class="card-features">
+            <li>✦ Treinamento de 30 dias incluído</li>
+            <li>✦ Traje espacial personalizado</li>
+            <li>✦ Câmara de gravidade zero</li>
+            <li>✦ Seguro interestelar completo</li>
+          </ul>
+          <div class="card-footer">
+            <div class="card-price"><span class="price-from">a partir de</span><strong>R$ 4,2M</strong></div>
+            <a href="#reservar" class="btn btn-outline">Ver Pacote</a>
+          </div>
+        </article>
+
+        <article class="destino-card glass featured reveal-item">
+          <div class="card-badge featured-badge">Experiência Total</div>
+          <div class="card-icon">🚀</div>
+          <h3>Estação Artemis</h3>
+          <p>21 dias vivendo e trabalhando na estação espacial lunar. Caminhadas espaciais, pesquisas e uma vista sem precedentes.</p>
+          <ul class="card-features">
+            <li>✦ Caminhada espacial guiada (EVA)</li>
+            <li>✦ Laboratório de microgravidade</li>
+            <li>✦ Curso de geologia lunar</li>
+            <li>✦ Comunicação diária com a Terra</li>
+          </ul>
+          <div class="card-footer">
+            <div class="card-price"><span class="price-from">a partir de</span><strong>R$ 18,7M</strong></div>
+            <a href="#reservar" class="btn btn-primary">Reservar</a>
+          </div>
+        </article>
+
+        <article class="destino-card glass reveal-item">
+          <div class="card-badge rare-badge">Exclusivo</div>
+          <div class="card-icon">🔴</div>
+          <h3>Marte</h3>
+          <p>A missão definitiva. 9 meses de viagem e 30 dias na superfície marciana. Para os verdadeiros pioneiros da humanidade.</p>
+          <ul class="card-features">
+            <li>✦ Pouso na superfície garantido</li>
+            <li>✦ Base habitável pressurizada</li>
+            <li>✦ Exploração do Vale Mariner</li>
+            <li>✦ Documentário exclusivo da viagem</li>
+          </ul>
+          <div class="card-footer">
+            <div class="card-price"><span class="price-from">a partir de</span><strong>R$ 312M</strong></div>
+            <a href="#reservar" class="btn btn-outline">Consultar</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERIA ========== -->
+  <section class="section galeria-section" id="galeria">
+    <div class="container">
+      <header class="section-header">
+        <p class="section-tag">Registros Reais</p>
+        <h2>A beleza do <span class="gradient-text">cosmos</span></h2>
+        <p class="section-desc">Imagens capturadas por nossos astronautas civis durante missões anteriores.</p>
+      </header>
+
+      <div class="galeria-grid">
+        <div class="galeria-item galeria-wide reveal-item" data-index="0">
+          <div class="galeria-img gi-1">
+            <div class="galeria-overlay">
+              <span class="galeria-tag">Órbita Lunar</span>
+              <p>Nascer da Terra visto da janela da cápsula</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item reveal-item" data-index="1">
+          <div class="galeria-img gi-2">
+            <div class="galeria-overlay">
+              <span class="galeria-tag">Estação Artemis</span>
+              <p>Interior do módulo de habitação</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item reveal-item" data-index="2">
+          <div class="galeria-img gi-3">
+            <div class="galeria-overlay">
+              <span class="galeria-tag">EVA</span>
+              <p>Caminhada espacial a 380.000 km da Terra</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item reveal-item" data-index="3">
+          <div class="galeria-img gi-4">
+            <div class="galeria-overlay">
+              <span class="galeria-tag">Superfície Marciana</span>
+              <p>Pôr do sol azul em Marte</p>
+            </div>
+          </div>
+        </div>
+        <div class="galeria-item galeria-wide reveal-item" data-index="4">
+          <div class="galeria-img gi-5">
+            <div class="galeria-overlay">
+              <span class="galeria-tag">Lançamento</span>
+              <p>Decolagem do cosmódromo VoidVoyage no Atacama</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIGHTBOX -->
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+        <button class="lightbox-close" aria-label="Fechar">&times;</button>
+        <div class="lightbox-img-wrap">
+          <div class="lightbox-img" id="lightbox-img"></div>
+        </div>
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COMO FUNCIONA ========== -->
+  <section class="section como-funciona" id="como-funciona">
+    <div class="container">
+      <header class="section-header">
+        <p class="section-tag">O Processo</p>
+        <h2>Da Terra ao <span class="gradient-text">espaço</span> em 4 etapas</h2>
+      </header>
+      <div class="steps-grid">
+        <div class="step glass reveal-item">
+          <div class="step-number">01</div>
+          <h4>Candidatura</h4>
+          <p>Preencha o formulário e nossa equipe médica avalia suas condições físicas e psicológicas para a missão.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step glass reveal-item">
+          <div class="step-number">02</div>
+          <h4>Treinamento</h4>
+          <p>30 a 90 dias de treinamento em nosso centro no deserto do Atacama, com simuladores de gravidade zero.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step glass reveal-item">
+          <div class="step-number">03</div>
+          <h4>Lançamento</h4>
+          <p>Decolagem a partir do cosmódromo VoidVoyage no Chile, com cerimônia de embarque e transmissão ao vivo.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step glass reveal-item">
+          <div class="step-number">04</div>
+          <h4>A Missão</h4>
+          <p>Viva a experiência da sua vida. Retorne com memórias, dados científicos e uma perspectiva transformada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MAPA ========== -->
+  <section class="section mapa-section" id="mapa">
+    <div class="container">
+      <header class="section-header">
+        <p class="section-tag">Nossa Base</p>
+        <h2>Cosmódromo <span class="gradient-text">VoidVoyage</span></h2>
+        <p class="section-desc">Localizado no deserto do Atacama, Chile — o lugar com o céu mais limpo do planeta. O ponto de partida para o universo.</p>
+      </header>
+      <div class="mapa-wrapper glass reveal-item">
+        <div class="mapa-info">
+          <div class="mapa-info-item">
+            <span class="mapa-icon">📍</span>
+            <div><strong>Localização</strong><p>Deserto do Atacama, Chile<br/>Lat: -23.86° / Lon: -69.08°</p></div>
+          </div>
+          <div class="mapa-info-item">
+            <span class="mapa-icon">✈️</span>
+            <div><strong>Como chegar</strong><p>Voo para Calama (CJC)<br/>Transfer VIP incluso no pacote</p></div>
+          </div>
+          <div class="mapa-info-item">
+            <span class="mapa-icon">🌡️</span>
+            <div><strong>Altitude</strong><p>3.200m acima do nível do mar.<br/>Céu sem poluição luminosa.</p></div>
+          </div>
+          <div class="mapa-info-item">
+            <span class="mapa-icon">🛸</span>
+            <div><strong>Infraestrutura</strong><p>3 plataformas de lançamento<br/>Centro de treinamento integrado</p></div>
+          </div>
+        </div>
+        <div class="mapa-embed">
+          <iframe
+            title="Localização do Cosmódromo VoidVoyage"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-70.5,-24.5,-68.5,-23.0&layer=mapnik&marker=-23.8634,-69.0867"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+          <div class="mapa-pin-label">🚀 Cosmódromo VoidVoyage — Atacama, Chile</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DEPOIMENTOS ========== -->
+  <section class="section depoimentos" id="depoimentos">
+    <div class="container">
+      <header class="section-header">
+        <p class="section-tag">Quem já foi</p>
+        <h2>Relatos de <span class="gradient-text">astronautas civis</span></h2>
+      </header>
+      <div class="depoimentos-grid">
+        <blockquote class="depoimento-card glass reveal-item">
+          <p>"Ver a Terra de longe mudou tudo. Voltei outra pessoa. O Overview Effect é real e a VoidVoyage foi perfeita em cada detalhe."</p>
+          <footer>
+            <div class="avatar">MR</div>
+            <div><strong>Marina Ribeiro</strong><span>CEO, Missão Lunar — 2025</span></div>
+          </footer>
+        </blockquote>
+        <blockquote class="depoimento-card glass reveal-item">
+          <p>"A caminhada espacial na Estação Artemis foi indescritível. Flutuar acima da Lua, olhando para o vazio… não existe dinheiro que pague isso."</p>
+          <footer>
+            <div class="avatar">TC</div>
+            <div><strong>Thiago Cavalcanti</strong><span>Empresário, Missão Artemis — 2026</span></div>
+          </footer>
+        </blockquote>
+        <blockquote class="depoimento-card glass reveal-item">
+          <p>"Pensei que seria um turismo de luxo. Foi muito mais. A equipe da VoidVoyage nos tratou como cientistas reais. Voltarei para Marte."</p>
+          <footer>
+            <div class="avatar">LA</div>
+            <div><strong>Luciana Andrade</strong><span>Médica, Missão Lunar — 2024</span></div>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <header class="section-header">
+        <p class="section-tag">Dúvidas Frequentes</p>
+        <h2>Perguntas sobre <span class="gradient-text">a missão</span></h2>
+      </header>
+      <div class="faq-grid">
+
+        <div class="faq-item glass reveal-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Preciso ser astronauta profissional para participar?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Não! Nosso programa foi desenvolvido para civis. O único requisito é passar pela avaliação médica e completar o treinamento de 30 a 90 dias no Atacama. Já levamos médicos, artistas, engenheiros e professores ao espaço.</p></div>
+        </div>
+
+        <div class="faq-item glass reveal-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Qual é o nível de risco das missões?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Mantemos 100% de taxa de retorno seguro em 38 missões. Utilizamos foguetes com tripla redundância de sistemas e protocolos desenvolvidos em parceria com agências espaciais internacionais. Cada missão conta com médicos a bordo.</p></div>
+        </div>
+
+        <div class="faq-item glass reveal-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Existe limite de idade ou condição física?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Idade mínima de 18 anos e sem limite máximo — nosso passageiro mais velho tinha 74 anos. O critério é a avaliação médica individualizada. Certas condições cardíacas ou pulmonares podem restringir, mas analisamos caso a caso.</p></div>
+        </div>
+
+        <div class="faq-item glass reveal-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Como funciona o pagamento e parcelamento?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Trabalhamos com entrada de 20% para reserva, 40% no início do treinamento e 40% até 30 dias antes do lançamento. Aceitamos transferência bancária internacional, cripto e financiamento via bancos parceiros.</p></div>
+        </div>
+
+        <div class="faq-item glass reveal-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>O que acontece se a missão for cancelada?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Em caso de cancelamento por nossa parte, você tem garantia de remarcação prioritária para a próxima missão ou reembolso integral de 100% dos valores pagos, sem burocracia.</p></div>
+        </div>
+
+        <div class="faq-item glass reveal-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Posso levar itens pessoais a bordo?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer"><p>Cada passageiro tem uma cota de 500g de itens pessoais, além de câmera fotográfica aprovada. Muitos levam cartas de família ou objetos simbólicos. Itens maiores podem ser negociados individualmente.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA / RESERVA ========== -->
+  <section class="section cta-section" id="reservar">
+    <div class="container">
+      <div class="cta-box glass">
+        <div class="cta-text">
+          <p class="section-tag">Vagas Limitadas</p>
+          <h2>Pronto para sair<br /><span class="gradient-text">do planeta?</span></h2>
+          <p>Inscreva-se na lista de espera. As próximas missões partem em 2027. Apenas 12 vagas por missão.</p>
+        </div>
+        <form class="cta-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nome">Nome completo</label>
+              <input type="text" id="nome" placeholder="Seu nome" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" placeholder="seu@email.com" autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="destino-form">Destino de interesse</label>
+            <select id="destino-form">
+              <option value="">Selecione um destino</option>
+              <option>🌙 Órbita Lunar</option>
+              <option>🚀 Estação Artemis</option>
+              <option>🔴 Superfície de Marte</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Entrar na Lista de Espera ✦</button>
+          <p class="form-disclaimer">Sem compromisso. Um consultor espacial entrará em contato em até 48h.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">VoidVoyage</span>
+          </a>
+          <p>A primeira agência de viagens espaciais do Brasil. Levamos sonhos além da atmosfera.</p>
+        </div>
+        <nav class="footer-links">
+          <div>
+            <strong>Missões</strong>
+            <a href="#">Órbita Lunar</a>
+            <a href="#">Estação Artemis</a>
+            <a href="#">Superfície de Marte</a>
+          </div>
+          <div>
+            <strong>Empresa</strong>
+            <a href="#">Sobre nós</a>
+            <a href="#">Segurança</a>
+            <a href="#">Parceiros</a>
+            <a href="#">Imprensa</a>
+          </div>
+          <div>
+            <strong>Suporte</strong>
+            <a href="#faq">FAQ</a>
+            <a href="#">Contato</a>
+            <a href="#">Termos</a>
+            <a href="#">Privacidade</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2027 VoidVoyage Ltda. Todos os direitos reservados. ANAC Espacial nº 0042.</p>
+        <p>Desenvolvido com IA Generativa — Atividade acadêmica de Web Design.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== WHATSAPP FLUTUANTE ========== -->
+  <a
+    href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20uma%20viagem%20espacial%20com%20a%20VoidVoyage!"
+    class="whatsapp-btn"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar no WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-tooltip">Fale conosco!</span>
+  </a>
+
+  <script>
+    /* --- Hamburger --- */
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks  = document.querySelector('.nav-links');
+    hamburger?.addEventListener('click', () => {
+      const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+      hamburger.setAttribute('aria-expanded', !expanded);
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+
+    /* --- Smooth scroll --- */
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const t = document.querySelector(a.getAttribute('href'));
+        if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      });
+    });
+
+    /* --- Form submit --- */
+    document.querySelector('.cta-form')?.addEventListener('submit', e => {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = '✓ Você está na lista! Aguarde contato.';
+      btn.disabled = true;
+      btn.style.background = 'rgba(80,200,120,0.3)';
+    });
+
+    /* --- Scroll reveal --- */
+    const revObs = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('revealed'), i * 80);
+          revObs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal-item').forEach(el => revObs.observe(el));
+
+    /* --- Parallax planet --- */
+    window.addEventListener('mousemove', e => {
+      const planet = document.querySelector('.planet');
+      const ring   = document.querySelector('.planet-ring');
+      if (!planet) return;
+      const x = (e.clientX / window.innerWidth  - 0.5) * 20;
+      const y = (e.clientY / window.innerHeight - 0.5) * 20;
+      planet.style.transform = `translate(${x}px,${y}px)`;
+      ring.style.transform   = `translate(${x*.6}px,${y*.6}px) rotateX(75deg)`;
+    });
+
+    /* --- Count-up --- */
+    const cuObs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = +el.dataset.target;
+        const suffix = el.dataset.suffix || '';
+        const step = target / (1800 / 16);
+        let cur = 0;
+        const t = setInterval(() => {
+          cur = Math.min(cur + step, target);
+          el.textContent = Math.floor(cur).toLocaleString('pt-BR') + suffix;
+          if (cur >= target) clearInterval(t);
+        }, 16);
+        cuObs.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.count-up').forEach(el => cuObs.observe(el));
+
+    /* --- Countdown --- */
+    const launchDate = new Date('2027-06-15T10:00:00Z');
+    function tick() {
+      const diff = launchDate - new Date();
+      if (diff <= 0) { document.querySelector('.countdown-banner').style.display='none'; return; }
+      const pad = n => String(n).padStart(2,'0');
+      document.getElementById('cd-days').textContent  = pad(Math.floor(diff/86400000));
+      document.getElementById('cd-hours').textContent = pad(Math.floor((diff%86400000)/3600000));
+      document.getElementById('cd-mins').textContent  = pad(Math.floor((diff%3600000)/60000));
+      document.getElementById('cd-secs').textContent  = pad(Math.floor((diff%60000)/1000));
+    }
+    tick(); setInterval(tick, 1000);
+
+    /* --- FAQ accordion --- */
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(el => {
+          el.classList.remove('open');
+          el.querySelector('.faq-question').setAttribute('aria-expanded','false');
+        });
+        if (!isOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+      });
+    });
+
+    /* --- Galeria Lightbox --- */
+    const captions = [
+      'Nascer da Terra visto da janela da cápsula — Órbita Lunar',
+      'Interior do módulo de habitação — Estação Artemis',
+      'Caminhada espacial (EVA) a 380.000 km da Terra',
+      'Pôr do sol azul na superfície de Marte',
+      'Decolagem do cosmódromo VoidVoyage — Atacama, Chile',
+    ];
+    const bgClasses = ['gi-1','gi-2','gi-3','gi-4','gi-5'];
+    const lightbox  = document.getElementById('lightbox');
+    const lbImg     = document.getElementById('lightbox-img');
+    const lbCaption = document.getElementById('lightbox-caption');
+
+    document.querySelectorAll('.galeria-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const i = +item.dataset.index;
+        lbImg.className = 'lightbox-img ' + bgClasses[i];
+        lbCaption.textContent = captions[i];
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+    const closeLb = () => { lightbox.classList.remove('open'); document.body.style.overflow = ''; };
+    document.querySelector('.lightbox-close')?.addEventListener('click', closeLb);
+    lightbox?.addEventListener('click', e => { if (e.target === lightbox) closeLb(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+  </script>
+</body>
+</html>
